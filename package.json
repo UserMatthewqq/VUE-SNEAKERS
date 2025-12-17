@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@formkit/auto-animate": "^0.8.2",
+    "axios": "^1.9.0",
+    "lodash.debounce": "^4.0.8",
+    "vue-router": "^4.5.1"
+  }
+}
